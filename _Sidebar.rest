@@ -1,0 +1,18 @@
+
+* `Skylark Wireless`_
+* `Iris drivers`_
+* `Iris demos`_
+* `Soapy SDR Home`_
+
+.. _`Skylark Wireless`: http://www.skylarkwireless.com/
+.. _`Iris drivers`: https://github.com/skylarkwireless/sklk-soapyiris/wiki
+.. _`Iris demos`: https://github.com/skylarkwireless/sklk-demos/wiki
+.. _`Soapy SDR Home`: https://github.com/pothosware/SoapySDR/wiki
+
+--------------------------------------------
+Resources
+--------------------------------------------
+
+* `Basic device tests`_
+
+.. _`Basic device tests`: https://github.com/skylarkwireless/sklk-soapyiris/blob/master/tests/README.md
