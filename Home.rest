@@ -1,0 +1,9 @@
+==================================================================
+Iris demos
+==================================================================
+
+Demonstration projects for the Skylark Iris radio modules
+
+* Main wiki for Iris driver support: https://github.com/skylarkwireless/sklk-soapyiris/wiki
+
+.. image:: https://raw.githubusercontent.com/wiki/skylarkwireless/sklk-soapyiris/images/iris_cbrs.jpeg
