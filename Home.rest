@@ -25,6 +25,7 @@ The captures will not disturb the currently running application, allowing for ba
 
 **Run the code:**
 
+Command line options can be used, or a device selection dialog will appear:
 ::
 
     sklk-demos/python/IrisSnooperGui.py
@@ -49,6 +50,7 @@ The control panel can be used to view and tweak settings live while an Iris appl
 
 **Run the code:**
 
+Command line options can be used, or a device selection dialog will appear:
 ::
 
-    sklk-demos/python/IrisSnooperGui.py
+    sklk-demos/python/IrisControlGui.py
