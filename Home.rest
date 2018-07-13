@@ -7,3 +7,48 @@ Demonstration projects for the Skylark Iris radio modules
 * Main wiki for Iris driver support: https://github.com/skylarkwireless/sklk-soapyiris/wiki
 
 .. image:: https://raw.githubusercontent.com/wiki/skylarkwireless/sklk-soapyiris/images/iris_cbrs.jpeg
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Iris Snooper GUI
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+The Iris Snooper GUI plots live Rx frequency and time domain plots from the specified iris on the network.
+The captures will not disturb the currently running application, allowing for basic passive monitoring.
+
+.. image:: https://raw.githubusercontent.com/wiki/skylarkwireless/sklk-demos/images/iris_snooper.png
+
+**Requirements:**
+
+* SoapySDR with python3 bindings enabled
+* SoapyIris driver installed
+* numpy, matplotlib, scipy for python3
+* pyqt5 for python3
+
+**Run the code:**
+
+::
+
+    sklk-demos/python/IrisSnooperGui.py
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Iris Control GUI
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+The Iris Control GUI provides a tabbed control panel for generic, advanced, and fine grained settings.
+The control panel can be used to view and tweak settings live while an Iris application is running.
+
+.. image:: https://raw.githubusercontent.com/wiki/skylarkwireless/sklk-demos/images/iris_control_main.png
+
+**Advanced controls for LMS7 registers**
+
+.. image:: https://raw.githubusercontent.com/wiki/skylarkwireless/sklk-demos/images/iris_control_advanced.png
+
+**Requirements:**
+
+* SoapySDR with python3 bindings enabled
+* SoapyIris driver installed
+* pyqt5 for python3
+
+**Run the code:**
+
+::
+
+    sklk-demos/python/IrisSnooperGui.py
