@@ -1,5 +1,5 @@
 ==================================================================
-Iris demos
+Iris Demos
 ==================================================================
 
 Demonstration projects for the Skylark Iris radio modules
@@ -54,3 +54,31 @@ Command line options can be used, or a device selection dialog will appear:
 ::
 
     sklk-demos/python/IrisControlGui.py
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+MIMO GUI
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Demonstrate MIMO capability on 2+ Iris-030s connected to each other over the bus (sharing clocks and a trigger).
+Half of boards are designated as TX and send complex sines in a TDMA style.
+The other half of boards are RX and plot received signal (the sinusoids from each TX radio).
+
+.. image:: https://raw.githubusercontent.com/wiki/skylarkwireless/sklk-demos/images/MIMOGui.png
+
+**Run the code:**
+
+Command line options can be used to specify the Irises, frequency, sample rate, gains, etc.
+
+
+--LTSMode uses one board, not in the array, to send an LTS followed by a sine wave (one from each antenna).
+Boards in an array receive on both antennas and align the signal to the LTS and display a plot per antenna.
+
+
+--Constellation sends random QPSK modulation data and plots it on a scatter plot.
+
+Use "f" to exit full screen mode, and "q" to quit (make sure graphic window is selected).
+
+**Requirements:**
+
+* SoapySDR with python3 bindings enabled
+* SoapyIris driver installed
+* pyqtgraph, numpy
