@@ -82,3 +82,21 @@ Use "f" to exit full screen mode, and "q" to quit (make sure graphic window is s
 * SoapySDR with python3 bindings enabled
 * SoapyIris driver installed
 * pyqtgraph, numpy
+
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Spectrum Analyzer and Decoder
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+We provide an install script for [Gqrx](http://gqrx.dk/) on Ubuntu 18.04 here: https://github.com/skylarkwireless/sklk-demos/blob/master/scripts/install_gqrx.sh
+
+Gqrx provides a receiver for AM, SSB, CW, FM-N and FM-W waveforms, as well as nice graphical spectrum analyzer.
+
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Other Projects and Demos
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+There are *many* other open-source SDR projects that work with Soapy basically out of the box, some are listed here:
+
+https://github.com/pothosware/SoapySDR/wiki#platforms
