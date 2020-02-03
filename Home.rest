@@ -93,6 +93,8 @@ We provide an install script for [Gqrx](http://gqrx.dk/) on Ubuntu 18.04 here: h
 Gqrx provides a receiver for AM, SSB, CW, FM-N and FM-W waveforms, as well as nice graphical spectrum analyzer.
 
 
+.. image:: https://raw.githubusercontent.com/wiki/skylarkwireless/sklk-demos/images/Gqrx-Configure.png
+.. image:: https://raw.githubusercontent.com/wiki/skylarkwireless/sklk-demos/images/Gqrx.png
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Other Projects and Demos
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
